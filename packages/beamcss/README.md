@@ -203,4 +203,5 @@ beam explain "hover:(bg-accent text-on-accent)"   # inspect parse tree
 - [GitHub](https://github.com/garrettsiegel/beamcss)
 - [@beamcss/vite](https://www.npmjs.com/package/@beamcss/vite) — Vite plugin
 - [@beamcss/postcss](https://www.npmjs.com/package/@beamcss/postcss) — PostCSS plugin
+- Author: [Garrett Siegel](https://garrettsiegel.com/)
 - License: MIT

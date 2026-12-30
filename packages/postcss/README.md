@@ -58,4 +58,5 @@ postcss >= 8
 - [beamcss.dev](https://beamcss.dev) — full docs & syntax reference
 - [beamcss (core)](https://www.npmjs.com/package/beamcss)
 - [GitHub](https://github.com/garrettsiegel/beamcss)
+- Author: [Garrett Siegel](https://garrettsiegel.com/)
 - License: MIT

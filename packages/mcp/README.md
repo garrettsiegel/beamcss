@@ -85,4 +85,5 @@ const server = createBeamMcpServer({ name: 'beamcss', version: '0.1.0' })
 
 - [beamcss (core)](https://www.npmjs.com/package/beamcss)
 - [GitHub](https://github.com/garrettsiegel/beamcss)
+- Author: [Garrett Siegel](https://garrettsiegel.com/)
 - License: MIT
