@@ -87,7 +87,7 @@ export function Footer() {
         </div>
 
         <div data-footer-bottom>
-          <span className="text-sm text-muted">© {year} Beam CSS · MIT License</span>
+          <span className="text-sm text-muted">© {year} Beam CSS · MIT License · By <a href="https://garrettsiegel.com/">Garrett Siegel</a></span>
           <span className="text-sm text-muted" style={{ fontFamily: 'var(--font-mono)' }}>
             v0.1.1
           </span>

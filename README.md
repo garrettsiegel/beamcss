@@ -1006,3 +1006,5 @@ pnpm audit --audit-level moderate
 ---
 
 *Beam CSS — focused styles, zero scatter.*
+
+Built by [Garrett Siegel](https://garrettsiegel.com/).
